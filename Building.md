@@ -1,14 +1,9 @@
-#Instructions for building libjson-c on windows.
+#Instructions for building libjson-c in mingw
 
-download http://oss.metaparadigm.com/json-c/json-c-0.9.tar.gz 
+1. download the latest source form github: https://github.com/json-c/json-c
 
-from the directory into which you downloaded the above \:
+2. set the following environment variables:
+    export ac_cv_func_realloc_0_nonnull=yes
+    export ac_cv_func_malloc_0_nonnull=yes
 
-    tar xvfz json-c-0.9.tar.gz
-    cd json-c-0.9
-    ## had to compile with -w (disable warnings otherwise it gave errors
-    ./configure CFLAGS=-w
-    make
-    make install
-
-original instructions found at http://trac.osgeo.org/postgis/wiki/DevWikiWinMingWSys_20#a17.CompilingJSON-C
+3. run mingw-configure && make && make install
