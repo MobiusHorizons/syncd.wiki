@@ -8,7 +8,6 @@ This tool is designed to be cross platform. Currently all the plugins are writte
 
 # Building
 
-In order to build, checkout the automake0 branch.
 You will need `libcurl` and `json-c` development libraries installed. 
 
 Then run these commands from the checked out folder.
