@@ -17,13 +17,13 @@ Will synchronize **user's** documents to dropbox, and will synchronize changes f
 
     $ syncd-add "file:///home/user/Documents" "dropbox:///user-documents" --monodirectional
 
-will only synchronize from **user's** documents to dropbox without pulling updates down from dropxox.
+will only synchronize from **user's** documents to Dropbox without pulling updates down from Dropbox.
 
 
 #Remove
 
 ### syntax: ###
 
-    $ syncd-add "plugin:///dir"
+    $ syncd-remove "plugin:///dir"
 
-This will remove all references to `plugin:///dir" from the rules file.
+This will remove all references to `plugin:///dir" from the rules file. (Please note that this is currently only half-implemented; it currently removes sources but not destinations)
