@@ -41,7 +41,7 @@ You can also use the python utilities in [syncd-rules](https://github.com/yjftsj
 These are included in the 
 [Ubuntu](https://github.com/MobiusHorizons/syncd/releases/download/v0.9/syncd_0.9_amd64.deb) and 
 [Fedora](https://github.com/MobiusHorizons/syncd/releases/download/v0.9/syncd-0.9-1.fedora.x86_64.rpm)
-packages as part of [release v0.9](https://github.com/MobiusHorizons/syncd/releases/tag/v0.9). You can find documentation for using these utilities on the [Managing-Rules](https://github.com/MobiusHorizons/syncd/wiki/Managing-Rules) wiki page.
+packages as part of [release v0.9](https://github.com/MobiusHorizons/syncd/releases/tag/v0.9). You can find documentation for using these utilities on [its wiki page](https://github.com/yjftsjthsd-g/syncd-rules/wiki).
 
 To add a rule run:
 
