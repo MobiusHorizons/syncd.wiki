@@ -21,3 +21,6 @@ Syncd is a program to sync folders between different places based on rules. For 
 * Try uploading a file through Dropbox's web interface to this folder
 
 * Switch to the file manager; your uploaded file should show up in the local folder
+
+Feel free to play around with the files to watch the synchronization taking place.
+#####`NOTE!` Some features are not working yet, so don't worry too much if something doesn't work. 
