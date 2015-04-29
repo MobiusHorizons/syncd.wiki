@@ -1,4 +1,4 @@
-* First, open a file browser to ~/syncd and create a folder called "Documents".
+* First, open a file manager to home and create a folder called syncd, then inside that create a folder called "Documents".
 
 * Now, in a terminal, do:
 
