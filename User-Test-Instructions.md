@@ -10,7 +10,7 @@ Syncd is a program to sync folders between different places based on rules. For 
 
 * You should get a browser prompt for access; allow it. You will at this point get an authentication string; copy-paste it into the terminal window and hit <Enter>.
 
-* Now open or switch to the `usertest` directory in your home folder. Try to create a folder, then make a text file in that folder (names don't matter).                                                      
+* Now open the `usertest` directory in your home folder. Try to create a folder, then make a text file in that folder (names don't matter).                                                      
 
 * Open [Dropbox](https://dropbox.com/) in a new tab
 
