@@ -14,7 +14,7 @@ Syncd is a program to sync folders between different places based on rules. For 
 
 * Open [Dropbox](https://dropbox.com/) in a new tab
 
-* Open the `usertest` folder
+* Open the `usertest` folder in Dropbox
 
 * At this point you should see the subfolder you added, and its contents
 
